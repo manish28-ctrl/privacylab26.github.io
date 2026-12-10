@@ -1,145 +1,199 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Lab Website</title>
-    <link rel="stylesheet" href="styles.css">
- <!-- OneTrust Cookies Consent Notice start for privacylab31.github.io -->
-<!-- Google Tag Manager -->
 
-    
-<!-- End Google Tag Manager -->
-   <!-- Your targeting cookie (no Secure flag for local) -->
+    <title>Privacy Lab Website</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- OneTrust Cookies Consent Notice -->
+    <!-- Google Tag Manager -->
+
+    <!-- End Google Tag Manager -->
+
+    <!-- Targeting Cookie -->
     <script type="text/plain" class="ot-sdk-class" data-category="C0004">
-      (function () {
-        const name = "targeting_id";
-        const value = "usr_47392_abx78";
-        const days = 30;
-        const d = new Date();
-        d.setTime(d.getTime() + days * 24 * 60 * 60 * 1000);
-        const expires = "expires=" + d.toUTCString();
-        document.cookie = `${name}=${value}; ${expires}; path=/; SameSite=Lax`;
-        console.log("✅ Targeting cookie set:", `${name}=${value}`);
-      })();
+        (function () {
+            const name = "targeting_id";
+            const value = "usr_47392_abx78";
+            const days = 30;
+
+            const d = new Date();
+            d.setTime(d.getTime() + days * 24 * 60 * 60 * 1000);
+
+            const expires = "expires=" + d.toUTCString();
+
+            document.cookie =
+                `${name}=${value}; ${expires}; path=/; SameSite=Lax`;
+
+            console.log("Targeting cookie set:", `${name}=${value}`);
+        })();
     </script>
 
-  <!-- OneTrust Embedded Web Form -->
-<script
-  src="https://privacyportal-in.onetrust.com/consent-embedded-forms/consent-receipt-scripts/OtFormStub.js"
-  data-id="53ec83ca-0693-46f3-a55b-110c3f8f5a64-test"
-  worker="https://consent-api.onetrust.com"
-></script>
+    <!-- OneTrust Embedded Web Form -->
+    <script
+        src="https://privacyportal-in.onetrust.com/consent-embedded-forms/consent-receipt-scripts/OtFormStub.js"
+        data-id="53ec83ca-0693-46f3-a55b-110c3f8f5a64-test"
+        worker="https://consent-api.onetrust.com">
+    </script>
 
- </head>
+</head>
+
 <body>
-     <!-- Dashboard Navigation -->
+
+    <!-- Dashboard Navigation -->
     <nav>
-
-
-
-
-      
         <ul>
-            <!-- Link to redirect to Users page -->
-            <li><button><a href="test2.html" id="Nav1">Users</a></button></li>
-            <li><a href="about.html">About</a></li>
-            <button id="trail" onclick ="open">Press Here</button>
-            <!-- Add other tabs like Dashboard, Settings, etc. -->
-        <script>
-            
-        </script>
+            <li>
+                <button>
+                    <a href="test2.html" id="Nav1">Users</a>
+                </button>
+            </li>
+
+            <li>
+                <a href="about.html">About</a>
+            </li>
+
+            <button id="trail" onclick="open">Press Here</button>
         </ul>
     </nav>
-<!-- Google Tag Manager (noscript) -->
 
-    
-<!-- End Google Tag Manager (noscript) -->
-</script>
+    <!-- Google Tag Manager (noscript) -->
+
+    <!-- End Google Tag Manager (noscript) -->
+
+
+    <!-- Page Update -->
     <div class="content">
-        <!-- UpdateHere -->
         <h1>Updated on WED NOV 18 10:08:24 UTC 2026</h1>
     </div>
+
+
+    <!-- Welcome Section -->
     <div>
-        <h1>Welcome to my Privacy Lab 26 website for Privacy tool integration testing</h1>
+        <h1>
+            Welcome to my Privacy Lab 26 website for Privacy tool integration testing
+        </h1>
     </div>
+
+
+    <!-- Cookie Description - Normal Page Content -->
+    <div class="cookie-description">
+        Cookies and similar technologies allow us to enhance site navigation,
+        provide personalized content, analyse site usage, and assist in our
+        marketing efforts. Your privacy is important to us, and you can manage
+        your preferences or withdraw consent anytime by clicking
+        “Adjust My Preferences” or visiting our cookie policy.
+    </div>
+
+
+    <!-- YouTube Video -->
     <div>
-        <!-- Add YouTube Video Here -->
         <div class="video-container">
-            <iframe width="560" height="315" src="https://www.youtube.com/embed/KVXnCdImOSk" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            <iframe
+                width="560"
+                height="315"
+                src="https://www.youtube.com/embed/KVXnCdImOSk"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+            </iframe>
         </div>
     </div>
 
-                 
-<a href="#" onclick="event.preventDefault(); OneTrust.ToggleInfoDisplay();">
-  Cookie settings
-</a>
-             
- 
+
+    <!-- OneTrust Cookie Settings -->
+    <a href="#" onclick="event.preventDefault(); OneTrust.ToggleInfoDisplay();">
+        Cookie settings
+    </a>
+
+
+    <!-- User Information Form -->
     <div>
-        <!-- Add Form Here -->
         <form id="user-info-form">
+
             <label for="name">Name:</label>
             <input type="text" id="name" name="name" required>
+
             <br><br>
+
             <label for="location">Location:</label>
             <input type="text" id="location" name="location" required>
+
             <br><br>
+
             <button type="submit">Submit</button>
+
         </form>
-         <div>
     </div>
-    <!-- OneTrust Cookies List start -->
-<div id="ot-sdk-cookie-policy"></div>
-<!-- OneTrust Cookies List end -->
-<!-- OneTrust Embedded Web Form -->
-<section id="privacy-preferences">
-    <h2>Manage Your Privacy Preferences</h2>
 
-    <p>
-      Exercise your privacy rights using the form below.
-    </p>
 
-    <div id="ot-container1"></div>
-</section>
+    <!-- OneTrust Cookies List -->
+    <div id="ot-sdk-cookie-policy"></div>
 
-      
+
+    <!-- OneTrust Privacy Preferences Web Form -->
+    <section id="privacy-preferences">
+
+        <h2>Manage Your Privacy Preferences</h2>
+
+        <p>
+            Exercise your privacy rights using the form below.
+        </p>
+
+        <div id="ot-container1"></div>
+
+    </section>
+
+
+    <!-- Footer -->
     <footer>
+
         <div>
+
             <p>&copy; 2024 Privacy Lab29</p>
-            <a href="#" id="cookies-notice-link">Cookies Policy</a> 
-            <a href="#" id="privacy-notice-link">Privacy Notice</a>
+
+            <a href="#" id="cookies-notice-link">
+                Cookies Policy
+            </a>
+
+            <a href="#" id="privacy-notice-link">
+                Privacy Notice
+            </a>
+
             <a href="https://privacyportal-in.onetrust.com/webform/53ec83ca-0693-46f3-a55b-110c3f8f5a64/2d21cd3b-7e9c-4439-87ed-44ffa09e5803">
-  Excersice Your Rights(COPY)
-</a>
-          <a href="#privacy-preferences" id="open-privacy-form">
-  Privacy Preferences
-</a>
-         </div>
-         <div>
+                Excersice Your Rights(COPY)
+            </a>
 
-        <!-- OneTrust Cookies Settings button start -->
+            <a href="#privacy-preferences" id="open-privacy-form">
+                Privacy Preferences
+            </a>
 
-<a href="#" id="openPrivacyChoices">
-    Your California Privacy Choices
-</a>
+        </div>
 
-<!-- OneTrust Cookies Settings button end -->
 
-   </footer>
-    <!-- Including the additional JavaScript files -->
-   <script src="script.js?v=20261120"></script>
-<script src="scriptcokies.js"></script>
-          </div>
+        <!-- OneTrust Your Privacy Choices -->
+        <div>
+
+            <a href="#" id="openPrivacyChoices">
+                Your California Privacy Choices
+            </a>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JavaScript Files -->
+    <script src="script.js?v=20261120"></script>
+
+    <script src="scriptcokies.js"></script>
+
     <script src="/privacylab26.github.io/privacy-popup.js" defer></script>
 
 
-
-  
 </body>
 </html>
-
-
-
-
